@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:14:31+00:00",
+ "updatedAt": "2026-12-06T17:15:26+00:00",
  "editions": [
   {
    "id": "2026-12-06-abend",
@@ -8,6 +8,14 @@
    "headline": "Ruhiger Sonntag: Fujifilm bringt mit der X-T6 eine neue Kamera-Generation, dazu ein Praxistipp zur Pre-Capture-Funktion der Sony a7 V.",
    "count": 2,
    "file": "ausgaben/2026-12-06-abend.json"
+  },
+  {
+   "id": "2026-12-06-abend-2",
+   "createdAt": "2026-12-06T18:07:32+01:00",
+   "slot": "abend",
+   "headline": "Kurze Ergänzung: Godox bringt den Rundkopf-Mini-Blitz iT32R mit X5-Triggern für Sony, Canon und weitere Systeme.",
+   "count": 1,
+   "file": "ausgaben/2026-12-06-abend-2.json"
   },
   {
    "id": "2026-12-06-morgen-3",

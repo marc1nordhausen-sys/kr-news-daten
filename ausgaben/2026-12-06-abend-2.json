@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-06-abend-2",
+ "createdAt": "2026-12-06T18:07:32+01:00",
+ "slot": "abend",
+ "headline": "Kurze Ergänzung: Godox bringt den Rundkopf-Mini-Blitz iT32R mit X5-Triggern für Sony, Canon und weitere Systeme.",
+ "items": [
+  {
+   "id": "godox-it32r",
+   "cat": "gear",
+   "title": "Godox iT32R: Rundkopf-Minblitz mit abnehmbarem X5-Trigger",
+   "teaser": "22-Ws-Blitz mit Rundkopf, TTL, HSS und Ring-Einstelllicht – auch für Sony und Canon.",
+   "summary": "Der Godox iT32R ist die Rundkopf-Version des Mini-Blitzes iT32 und leistet laut Hersteller rund 22 Ws bei etwa 1,5 s Ladezeit und bis zu 510 Vollleistungsblitzen pro Akkuladung. Er unterstützt TTL, High-Speed-Sync bis 1/8000 s sowie Synchronisation auf den ersten und zweiten Verschlussvorhang; das 3-W-Einstelllicht sitzt als LED-Ring um den Kopf. Der Blitz hat keinen eigenen Blitzschuh, sondern braucht den separat erhältlichen X5-Trigger in der Version für das jeweilige Kamerasystem; abgenommen arbeitet er als Funkempfänger. DPReview nennt 89 US-Dollar ohne Trigger, der X5 kostet je nach System 20 bis 34 US-Dollar.",
+   "why": "Ein günstiger, leichter Aufsteckblitz, der sich ohne Umbau entfesseln lässt – mit eigener X5-S-Variante für Sony und Unterstützung von Canon.",
+   "source": "Godox",
+   "url": "https://www.godox.com/product-e/iT32R.html",
+   "sources": [
+    {
+     "name": "DPReview",
+     "url": "https://www.dpreview.com/news/godox-it32r-announcement/"
+    }
+   ],
+   "date": "2026-12-02",
+   "score": 4,
+   "tags": [
+    "Blitz",
+    "Godox",
+    "TTL",
+    "Off-Camera"
+   ],
+   "videos": [],
+   "sourceType": "hersteller"
+  }
+ ]
+}
