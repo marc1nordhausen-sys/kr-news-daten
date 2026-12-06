@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-06-abend",
+ "createdAt": "2026-12-06T18:09:12+01:00",
+ "slot": "abend",
+ "headline": "Ruhiger Sonntag: Fujifilm bringt mit der X-T6 eine neue Kamera-Generation, dazu ein Praxistipp zur Pre-Capture-Funktion der Sony a7 V.",
+ "items": [
+  {
+   "id": "fujifilm-x-t6",
+   "cat": "kamera",
+   "title": "Fujifilm X-T6: 40 MP, X-Processor 6 und 8K/30p intern",
+   "teaser": "Neuer BSI-Sensor, schnellerer Prozessor, bis 8 Blenden IBIS – Start am 17. Dezember.",
+   "summary": "Fujifilm hat am 2. Dezember die X-T6 vorgestellt. Sie nutzt einen neuen rückwärtig belichteten X-Trans CMOS 6 HR mit rund 40,2 MP und den X-Processor 6, der laut Fujifilm etwa 20 % schneller rechnet als der Vorgänger. Video nimmt sie in 8K/30p mit 4:2:2 10 Bit sowie F-Log und F-Log2 auf, der Fünf-Achsen-Stabilisator schafft bis zu 8 Blendenstufen in der Bildmitte. Der Verkauf beginnt ab dem 17. Dezember 2026, in Silber und Schwarz.",
+   "why": "Als neue APS-C-Generation setzt die X-T6 den Maßstab, an dem sich kommende Sony- und Canon-APS-C-Modelle messen lassen müssen.",
+   "source": "Fujifilm",
+   "url": "https://www.fujifilm.com/jp/en/news/hq/14248",
+   "sources": [
+    {
+     "name": "Fujifilm X Series",
+     "url": "https://www.fujifilm-x.com/global/news/introducing-fujifilm-x-t6/"
+    }
+   ],
+   "date": "2026-12-02",
+   "score": 4,
+   "tags": [
+    "Fujifilm",
+    "APS-C",
+    "8K",
+    "Neuheit"
+   ],
+   "videos": [],
+   "sourceType": "hersteller",
+   "image": "bilder/2026-12-06-abend/fujifilm-x-t6.jpg"
+  },
+  {
+   "id": "tipp-sony-a7v-pre-capture",
+   "cat": "tipps",
+   "title": "Sony a7 V: Mit Pre-Capture bis zu 1 Sekunde rückwirkend aufnehmen",
+   "teaser": "So nutzt du Pre-Capture – und welche Verschlusszeit-Grenzen dabei gelten.",
+   "summary": "Du findest die Funktion unter MENU → Shooting → [Drive Mode] → [Pre-Capture Settings] (Menünamen wie im englischen Handbuch); die Aufnahmezeit vor dem Auslösen stellst du zwischen 0,03 und 1,0 Sekunden ein. Sie funktioniert nur mit elektronischem Verschluss in Serienaufnahme oder mit [Cnt Shoot Speed Boost]. Als Startauslöser wählst du Halbdrücken, die AF-On-Taste oder beides – steht [AF w/ Shutter] auf On, startet Halbdrücken Pre-Capture immer. Beachte: Bei 30 Bildern/s ist 1/30 s die längste Verschlusszeit, bei 20 Bildern/s oder weniger 1/8 s.",
+   "why": "Bei Vögeln, Sport oder Kindern rettet Pre-Capture den entscheidenden Moment, den die Reaktionszeit sonst verpasst.",
+   "source": "Sony Hilfe-Leitfaden ILCE-7M5",
+   "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/231h_pre_capture.html",
+   "sources": [
+    {
+     "name": "Sony Hilfe-Leitfaden: Auswahl-/Memo-Aufnahme",
+     "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/231h_selection_memo_shoot.html"
+    }
+   ],
+   "date": "2026-12-06",
+   "score": 4,
+   "tags": [
+    "Sony a7 V",
+    "Pre-Capture",
+    "Serienbild"
+   ],
+   "sourceType": "hersteller",
+   "videos": []
+  }
+ ]
+}

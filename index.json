@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-12-06T11:10:34+00:00",
+ "updatedAt": "2026-12-06T17:14:31+00:00",
  "editions": [
+  {
+   "id": "2026-12-06-abend",
+   "createdAt": "2026-12-06T18:09:12+01:00",
+   "slot": "abend",
+   "headline": "Ruhiger Sonntag: Fujifilm bringt mit der X-T6 eine neue Kamera-Generation, dazu ein Praxistipp zur Pre-Capture-Funktion der Sony a7 V.",
+   "count": 2,
+   "file": "ausgaben/2026-12-06-abend.json"
+  },
   {
    "id": "2026-12-06-morgen-3",
    "createdAt": "2026-12-06T02:43:36+01:00",
