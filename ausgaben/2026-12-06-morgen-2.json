@@ -4,116 +4,33 @@
  "id": "2026-12-06-morgen-2",
  "items": [
   {
-   "cat": "kamera",
-   "date": "2026-12-02",
-   "id": "fuji-xf50-140-ii",
-   "score": 4,
-   "source": "PetaPixel",
-   "summary": "Fujifilm hat am 2. Dezember zusammen mit der X-T6 die zweite Version des XF50-140mm F2.8 vorgestellt. Es wiegt 615 g, ist rund 38 Prozent leichter und 40 mm kürzer als der Vorgänger und ist das erste Fujifilm-Zoom mit Floating Focus. Der Stabilisator schafft bis zu 5,5 Blendenstufen, das Objektiv ist wetterfest und funktioniert mit den Telekonvertern XF1.4X und XF2X. Es kommt im Februar 2027 für 1.799,95 US-Dollar bzw. 1.499 Pfund, eine Stativschelle liegt nicht mehr bei.",
-   "tags": [
-    "Fujifilm",
-    "Objektiv",
-    "Tele"
-   ],
-   "teaser": "Das Profi-Tele für X-Mount wiegt nur noch 615 g und ist 40 mm kürzer.",
-   "title": "Fujinon XF50-140mm F2.8 II: 38 Prozent leichter, ab Februar",
-   "url": "https://petapixel.com/2026/12/02/fujifilms-shrunk-down-50-140mm-f-2-8-r-lm-ois-wr-ii-is-all-around-improved/",
-   "videos": [],
-   "why": "Wer Hochzeiten, Events oder Sport mit Fujifilm fotografiert, spart viel Gewicht im Tagesgepäck.",
-   "sourceType": "fachmedium"
-  },
-  {
-   "cat": "kamera",
-   "date": "2026-12-02",
-   "id": "nikkor-z-dx-8-16",
-   "score": 3,
-   "source": "PetaPixel",
-   "summary": "Zusammen mit der Z70 hat Nikon die Entwicklung des Nikkor Z DX 8-16mm f/2.8 VR bekanntgegeben. Das Ultraweitwinkel entspricht 12 bis 24 mm an Vollformat, hat eine durchgehende Blende f/2.8 und einen Bildstabilisator. Preis und Termin nennt Nikon noch nicht. Ein 77-mm-Filtergewinde leitet Digital Camera World nur aus Pressebildern ab, das ist nicht bestätigt.",
-   "tags": [
-    "Nikon",
-    "Objektiv",
-    "APS-C"
-   ],
-   "teaser": "Nikons weitestes APS-C-Zoom mit durchgehender Blende f/2.8.",
-   "title": "Nikon entwickelt Nikkor Z DX 8-16mm f/2.8 VR",
-   "url": "https://petapixel.com/2026/12/02/nikon-is-developing-a-nikkor-z-dx-8-16mm-f-2-8-lens-its-widest-ever-aps-c-zoom/",
-   "videos": [],
-   "why": "Für Vlogger, Architektur und Innenräume an APS-C-Bodies wie der Z70 fehlte bisher ein lichtstarkes Ultraweitwinkel.",
-   "sourceType": "fachmedium"
-  },
-  {
    "cat": "sony",
    "date": "2026-12-02",
    "id": "sony-camera-verify",
    "score": 4,
-   "source": "PetaPixel",
-   "summary": "Seit dem 2. Dezember können nicht mehr nur Nachrichtenagenturen, sondern auch einzelne Fotografen mit Sonys Camera Authenticity Solution Echtheitsberichte als teilbare Webseite erzeugen. Unterstützt werden JPEG und ARW, aber kein Video. Kompatibel sind unter anderem Alpha 1 II, Alpha 9 III, Alpha 7R VI, Alpha 7 V, Alpha 7 IV sowie FX3 und FX30 (nur Fotos). Nötig ist eine kostenpflichtige Kameralizenz plus Credits; die Angaben zum Preis widersprechen sich (24,99 US-Dollar pro Jahr oder pro Monat), Sony nennt für den Advanced-Plan 19,99 US-Dollar im Monat.",
+   "source": "Sony Alpha Universe",
+   "summary": "Seit dem 2. Dezember können nicht nur Nachrichtenagenturen, sondern alle Fotografen mit Sonys Camera Verify einen teilbaren Echtheitsbericht für ihre Fotos erzeugen. Er zeigt, dass ein Bild aus einer kompatiblen Sony-Kamera stammt, und fasst Bearbeitungen zusammen. Unterstützt werden JPEG und ARW, aber kein Video, unter anderem mit α1 II, α1, α9 III, α7R VI, α7R V, α7S III, α7 V, α7 IV, FX3 und FX30. Nötig sind eine Signatur-Lizenz für 24,99 US-Dollar im Jahr und ein Camera-Verify-Plan: kostenlos mit 1 Credit pro Monat oder Basic für 7,99 US-Dollar mit 30 Credits.",
    "tags": [
     "Sony",
     "Echtheit",
     "C2PA"
    ],
-   "teaser": "Sony öffnet seine Foto-Echtheitsprüfung für Einzelne, gegen Abo und Credits.",
-   "title": "Sony Camera Verify: Echtheitsnachweis jetzt für alle Fotografen",
-   "url": "https://petapixel.com/2026/12/02/sony-brings-content-authenticity-to-all-photographers-for-a-price/",
+   "teaser": "Echtheitsnachweis für Fotos aus Sony-Kameras, jetzt auch für Einzelne.",
+   "title": "Sony Camera Verify jetzt für alle Fotografen",
+   "url": "https://alphauniverse.com/stories/sony-electronics-expands-its-camera-authenticity-solution-to-photographers/",
    "videos": [],
-   "why": "Wer Reportage oder Wettbewerbsbilder verkauft, kann damit belegen, dass ein Foto nicht KI-generiert oder manipuliert ist.",
-   "sourceType": "fachmedium"
-  },
-  {
-   "cat": "kamera",
-   "date": "2026-11-24",
-   "id": "nikon-zr-firmware-2",
-   "score": 4,
-   "source": "Digital Camera World",
-   "summary": "Seit dem 24. November steht die kostenlose Firmware 2.00 für die Nikon ZR im Download Center. Sie bringt Log3G10 mit REDWideGamutRGB auch für H.265, vier Stufen Rauschunterdrückung bei Log-Aufnahmen, 3D-LUTs auf dem HDMI-Ausgang und Fokus-Peaking bei R3D NE mit LUT. Open Gate und eine anamorphotische Entzerrung fehlen noch, Nikon will sie 2027 nachliefern.",
-   "tags": [
-    "Nikon",
-    "Firmware",
-    "Video"
-   ],
-   "teaser": "Log3G10 in H.265, LUT über HDMI und weniger Flackern im Dunkeln.",
-   "title": "Nikon ZR Firmware 2.00: RED-Farbwissenschaft auch in H.265",
-   "url": "https://www.digitalcameraworld.com/tech/firmware/nikon-zr-firmware-2-00-is-out-now-bringing-red-color-science-to-this-compact-video-camera",
-   "videos": [
+   "why": "Für Wettbewerbe, Agenturen und Kunden lässt sich so belegen, dass ein Foto echt aus der Kamera stammt und nicht KI-generiert ist.",
+   "sourceType": "hersteller",
+   "sources": [
     {
-     "title": "Nikon ZR Firmware 2.00 jetzt downloaden: Das ist neu",
-     "yt": "tELCBAHuCsU",
-     "image": "bilder/2026-12-06-morgen-2/nikon-zr-firmware-2--tELCBAHuCsU.jpg"
+     "name": "DPReview",
+     "url": "https://www.dpreview.com/news/sony-expands-camera-verify-beyond-newsrooms-with-a-subscription/"
     },
     {
-     "title": "Nikon ZR Firmware 2.0: neues Format, kleinere Dateien, neue Rauschunterdrückung",
-     "yt": "TSt8TWzZRSY",
-     "image": "bilder/2026-12-06-morgen-2/nikon-zr-firmware-2--TSt8TWzZRSY.jpg"
-    },
-    {
-     "title": "Nikon ZR Low-Light-Test mit Firmware 2.00: H.265 gegen R3D NE",
-     "yt": "5SHhlSqf2CI",
-     "image": "bilder/2026-12-06-morgen-2/nikon-zr-firmware-2--5SHhlSqf2CI.jpg"
+     "name": "Digital Camera World",
+     "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/sony-camera-shooters-now-you-can-prove-that-you-at-least-took-your-photos-thanks-to-sonys-new-camera-verify-service-but-at-a-cost"
     }
-   ],
-   "why": "Du bekommst den RED-Look jetzt in deutlich kleineren Dateien, ohne gleich RAW aufnehmen zu müssen.",
-   "sourceType": "fachmedium",
-   "image": "bilder/2026-12-06-morgen-2/nikon-zr-firmware-2.jpg"
-  },
-  {
-   "cat": "software",
-   "date": "2026-11-23",
-   "id": "pixelloupe",
-   "score": 3,
-   "source": "PetaPixel",
-   "summary": "PixelLoupe ist ein freier, quelloffener RAW-Editor für macOS mit Bibliothek- und Entwickeln-Modul nach dem Vorbild von Lightroom Classic. Er bearbeitet nicht destruktiv, verwaltet Kataloge, Bewertungen und IPTC-Daten und kann Lightroom-Classic-Kataloge mit Presets und Smart-Sammlungen übernehmen. Aktuell ist Version 1.4.2, sie läuft nur ab macOS 27. Das Projekt ist jung und noch wenig verbreitet.",
-   "tags": [
-    "Mac",
-    "Open Source",
-    "RAW"
-   ],
-   "teaser": "Open-Source-RAW-Editor mit Katalog, liest Lightroom-Classic-Kataloge ein.",
-   "title": "PixelLoupe: kostenloser Lightroom-Ersatz für den Mac",
-   "url": "https://petapixel.com/2026/11/23/free-mac-photo-editor-channels-aperture-and-lightroom-classic/",
-   "videos": [],
-   "why": "Eine Option für alle, die aus dem Adobe-Abo aussteigen wollen, ohne ihren Katalog aufzugeben.",
-   "sourceType": "fachmedium"
+   ]
   },
   {
    "cat": "ki-bild",
@@ -130,35 +47,10 @@
    "teaser": "1 MP in rund 3 Sekunden, ab 0,015 US-Dollar pro Bild.",
    "title": "FLUX 3.1 Image: schneller, günstiger, mit Maskenbearbeitung",
    "url": "https://bfl.ai/blog/flux-3-1",
-   "videos": [
-    {
-     "title": "FLUX 3.1 ist da und kostenlos testbar",
-     "yt": "8f9PoXI_Kwg",
-     "image": "bilder/2026-12-06-morgen-2/flux-3-1-image--8f9PoXI_Kwg.jpg"
-    }
-   ],
+   "videos": [],
    "why": "Gezielte Korrekturen per Maske machen Iterationen mit Kunden planbarer.",
    "sourceType": "hersteller",
    "image": "bilder/2026-12-06-morgen-2/flux-3-1-image.jpg"
-  },
-  {
-   "cat": "radar",
-   "date": "2026-12-03",
-   "id": "viltrox-missing-standard",
-   "score": 3,
-   "source": "PetaPixel",
-   "summary": "Viltrox teasert ein unbenanntes Objektiv unter dem Titel „The Missing Standard“. Das Teaserbild platziert es auf einer Brennweitenskala zwischen 27 und 56 mm, Daten gibt es noch keine. Die Vorstellung ist für den 10. Dezember um 8 Uhr Ostküstenzeit (14 Uhr MEZ) angesetzt. Gerüchteseiten spekulieren über ein 40mm f/1.2 Pro, das ist unbestätigt.",
-   "tags": [
-    "Viltrox",
-    "Objektiv",
-    "Termin"
-   ],
-   "teaser": "Teaser „The Missing Standard“: Brennweite zwischen 27 und 56 mm.",
-   "title": "Viltrox zeigt am 10. Dezember ein neues Standardobjektiv",
-   "url": "https://petapixel.com/reel/2026/12/03/viltroxs-latest-lens-teaser-is-a-focal-length-guessing-game/",
-   "videos": [],
-   "why": "Viltrox baut Objektive für Sony E und Canon RF; ein lichtstarkes Standardobjektiv wäre eine günstige Alternative zu den Originalen.",
-   "sourceType": "geruecht"
   },
   {
    "cat": "tipps",
@@ -178,32 +70,6 @@
    "videos": [],
    "why": "Bei hochauflösenden Kameras mit 40 MP und mehr sind deine Monats-Credits sonst schnell aufgebraucht.",
    "sourceType": "hersteller"
-  },
-  {
-   "cat": "tipps",
-   "date": "2026-12-02",
-   "id": "tipp-xt6-forte-chrome",
-   "score": 3,
-   "source": "Fuji X Weekly",
-   "summary": "Die X-T6 hat 21 Filmsimulationen, neu ist Forte Chrome nach dem Vorbild des Diafilms Fortia SP. Fuji X Weekly empfiehlt sie vor allem für farbige Landschaftsfotos und hat erste Rezepte wie „Vibrant Arizona“ veröffentlicht, mit Belichtungskorrektur meist +2/3 bis +1 2/3. D-Range-Priorität wurde durch „Area Optimal D Range“ ersetzt. Die Tests liefen mit Vorserien-Firmware, das Menü kann sich also noch ändern.",
-   "tags": [
-    "Fujifilm",
-    "Filmsimulation",
-    "JPEG"
-   ],
-   "teaser": "Neue Filmsimulation und was sich im Menü geändert hat.",
-   "title": "X-T6: Forte Chrome für Landschaft, D-Range-Priorität ist weg",
-   "url": "https://fujixweekly.com/2026/12/02/review-fujifilm-x-t6-mild-update-or-major-milestone/",
-   "videos": [
-    {
-     "title": "Ich habe die Fujifilm X-T6 ausprobiert",
-     "yt": "Pv0a3nZqdd8",
-     "image": "bilder/2026-12-06-morgen-2/tipp-xt6-forte-chrome--Pv0a3nZqdd8.jpg"
-    }
-   ],
-   "why": "Wer JPEGs direkt aus der Kamera liefert, sollte die neue Simulation vor dem ersten Auftrag ausprobieren.",
-   "sourceType": "fachmedium",
-   "image": "bilder/2026-12-06-morgen-2/tipp-xt6-forte-chrome.jpg"
   }
  ],
  "slot": "morgen"

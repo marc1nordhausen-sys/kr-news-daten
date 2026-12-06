@@ -27,64 +27,9 @@
     "EOS R6 V",
     "EOS R50 V"
    ],
-   "videos": [
-    {
-     "yt": "yGLaIom_JYc",
-     "title": "How to Update Firmware on Canon R6 III",
-     "image": "bilder/2026-12-06-morgen-3/canon-firmware-r6iii-r6v-r50v--yGLaIom_JYc.jpg"
-    }
-   ],
+   "videos": [],
    "sourceType": "hersteller",
    "image": "bilder/2026-12-06-morgen-3/canon-firmware-r6iii-r6v-r50v.jpg"
-  },
-  {
-   "id": "radar-sony-highend-januar",
-   "cat": "radar",
-   "title": "Gerücht: Sehr hochwertige Alpha kommt im Januar – A7S IV oder A9 IV",
-   "teaser": "Sony Alpha Rumors erwartet eine High-End-Alpha für Januar 2027",
-   "summary": "Sony Alpha Rumors schreibt, eine neue, sehr hochwertige Alpha komme „nächsten Monat“, also im Januar 2027; zur Wahl stünden derzeit eine A7S IV und eine A9 IV. Ein zuvor gemeldetes großes Firmware-Update für die A7S III hat sich als falsch erwiesen. Der Beitrag nennt kein Datum, keinen Preis und keine technischen Daten; eine Einstufung (RUMOR/WILD RUMOR) fehlt.",
-   "why": "Wer über eine A7S III-Nachfolge oder eine neue Sport-Alpha nachdenkt, sollte Käufe bis Januar abwägen.",
-   "source": "Sony Alpha Rumors",
-   "url": "https://www.sonyalpharumors.com/its-very-good-news-that-the-sony-a7siii-firmware-update-rumor-was-wrong/",
-   "sources": [],
-   "date": "2026-12-04",
-   "score": 4,
-   "tags": [
-    "Gerücht",
-    "A7S IV",
-    "A9 IV",
-    "Januar 2027"
-   ],
-   "videos": [],
-   "sourceType": "geruecht",
-   "image": "bilder/2026-12-06-morgen-3/radar-sony-highend-januar.jpg"
-  },
-  {
-   "id": "radar-canon-aps-c-linie-2027",
-   "cat": "radar",
-   "title": "Gerücht: Canon plant neue APS-C-Kameralinie für Anfang 2027",
-   "teaser": "Laut Canon Rumors kommt ein neues APS-C-Modell im Stil der EOS R8 Mark II",
-   "summary": "Digital Camera World berichtet unter Berufung auf Canon Rumors über ein neues APS-C-Modell von Canon, das Anfang 2027 erscheinen könnte, eventuell rund um die CP+ im Februar. Es soll sich am Design der EOS R8 Mark II orientieren. Name, Preis und technische Daten sind nicht bekannt; eine CR-Einstufung wird nicht genannt.",
-   "why": "Für RF-S-Nutzer könnte 2027 eine neue Gehäuseoption zwischen Einsteiger- und Profiklasse kommen.",
-   "source": "Digital Camera World",
-   "url": "https://digitalcameraworld.com/cameras/mirrorless-cameras/canon-is-launching-a-new-upmarket-aps-c-camera-line-in-2027-report",
-   "sources": [
-    {
-     "name": "Canon Rumors",
-     "url": "https://www.canonrumors.com/canons-aps-c-lineup-is-getting-a-shake-up/"
-    }
-   ],
-   "date": "2026-12-05",
-   "score": 3,
-   "tags": [
-    "Gerücht",
-    "APS-C",
-    "RF-S",
-    "CP+ 2027"
-   ],
-   "videos": [],
-   "sourceType": "geruecht",
-   "image": "bilder/2026-12-06-morgen-3/radar-canon-aps-c-linie-2027.jpg"
   },
   {
    "id": "tipp-fx5-netflix-einstellungen",
@@ -109,13 +54,7 @@
     "X-OCN",
     "Cine EI"
    ],
-   "videos": [
-    {
-     "yt": "_NlC2NsnKw4",
-     "title": "Your FX5 Is Showing You the Wrong ISO – How to use Cine EI Correctly",
-     "image": "bilder/2026-12-06-morgen-3/tipp-fx5-netflix-einstellungen--_NlC2NsnKw4.jpg"
-    }
-   ],
+   "videos": [],
    "sourceType": "fachmedium",
    "image": "bilder/2026-12-06-morgen-3/tipp-fx5-netflix-einstellungen.jpg"
   }
