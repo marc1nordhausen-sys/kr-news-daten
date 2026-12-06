@@ -1,0 +1,29 @@
+{
+ "updatedAt": "2026-12-06T11:10:34+00:00",
+ "editions": [
+  {
+   "id": "2026-12-06-morgen-3",
+   "createdAt": "2026-12-06T02:43:36+01:00",
+   "slot": "morgen",
+   "headline": "Ruhige Nacht: Canon bringt Firmware für R6 Mark III, R6 V und R50 V, dazu Gerüchte über eine High-End-Alpha im Januar und eine neue Canon-APS-C-Linie.",
+   "count": 4,
+   "file": "ausgaben/2026-12-06-morgen-3.json"
+  },
+  {
+   "id": "2026-12-06-morgen-2",
+   "createdAt": "2026-12-06T02:27:43+01:00",
+   "slot": "morgen",
+   "headline": "Ergänzung: Sonys Echtheitsnachweis für alle Fotografen, neue Objektive von Fujifilm und Nikon, FLUX 3.1 und ein Teaser von Viltrox.",
+   "count": 9,
+   "file": "ausgaben/2026-12-06-morgen-2.json"
+  },
+  {
+   "id": "2026-12-06-morgen",
+   "createdAt": "2026-12-06T02:13:00+01:00",
+   "slot": "morgen",
+   "headline": "Rückblick auf die Woche: Nikon Z70 und Fujifilm X-T6 mit 8K, DaVinci Resolve 21.2.1, Figmas neue Agenten und Adobes Relight und Color Mode.",
+   "count": 10,
+   "file": "ausgaben/2026-12-06-morgen.json"
+  }
+ ]
+}
